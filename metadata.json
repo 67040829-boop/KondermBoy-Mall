@@ -1,0 +1,6 @@
+{
+  "name": "ช้อปปิ้งรัน (ShopDash Mall)",
+  "description": "เกมพิกเซลแข่งกันวิ่งฟามเสื้อผ้าในห้าง เลือกตัวละครและโหมดความยาก แข่งทำโจทย์แต่งตัวกับบอทก่อนหมดเวลา",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
